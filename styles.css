@@ -1,0 +1,101 @@
+/* App background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #6B73FF, #000DFF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Center app card */
+.app-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.app-card {
+    background: rgba(255,255,255,0.95);
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    width: 450px;
+    max-width: 90%;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    color: #1E2A78;
+    margin-bottom: 20px;
+}
+
+/* Paragraph to type */
+#text {
+    background: #f7f7f7;
+    padding: 15px 20px;
+    border-radius: 12px;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    min-height: 70px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Typing area */
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #6B73FF;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+}
+
+textarea:focus {
+    border-color: #FF6B6B;
+    box-shadow: 0 0 10px rgba(255,107,107,0.3);
+}
+
+/* Info */
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#submit { background: #6B73FF; color: white; }
+#submit:hover { background: #4e57d2; transform: translateY(-2px); }
+
+#retake { background: #FF6B6B; color: white; }
+#retake:hover { background: #e04f4f; transform: translateY(-2px); }
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #1E2A78;
+}
+
