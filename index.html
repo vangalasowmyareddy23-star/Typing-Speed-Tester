@@ -4,14 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Typing Test App</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1828/1828919.png">
 </head>
 <body>
 <div class="app-container">
     <div class="app-card">
         <h1>Typing Test App</h1>
         <p id="text">The quick brown fox jumps over the lazy dog.</p>
-        <textarea id="input" placeholder="Start typing here..."></textarea>
+        <textarea id="input" placeholder="Start typing here... (Timer starts automatically)" aria-label="Typing input area"></textarea>
         <div class="info">
             <span>Time Left: <span id="time">60</span>s</span>
             <span>WPM: <span id="wpm">0</span></span>
@@ -28,6 +29,3 @@
 <script src="script.js"></script>
 </body>
 </html>
-
-
-
